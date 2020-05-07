@@ -1,1 +1,2 @@
-https://github.com/RomanPozhig/WWW-conference/blob/master/Пожигайло_WWW_Conference.rsf
+Первый уровень IDEF0 диаграммы :
+![](https://i.imgur.com/zQTfhN9.png)
