@@ -1,17 +1,17 @@
 Первый уровень IDEF0 диаграммы :
-![](https://i.imgur.com/gtauOMH.png)
+![](https://i.imgur.com/vOZj3Dq.png)
 
 Второй уровень :
-![](https://i.imgur.com/rvymZxU.png) 
+![](https://i.imgur.com/8yljGA6.png) 
 
-Третий уровень (Формирование команды) : 
-![](https://i.imgur.com/hidcUwm.png)
+Третий уровень (Регистрация) : 
+![](https://i.imgur.com/j0LrHYt.png)
 
-Третий уровень (Разработка проекта) : 
-![](https://i.imgur.com/7UacZbw.png)
+Третий уровень (Авторизация) : 
+![](https://i.imgur.com/ffZKXuI.png)
 
-Третий уровень (Развертывание и внедрение) : 
-![](https://i.imgur.com/nJuFQdN.png)
+Третий уровень (Добавление темы) : 
+![](https://i.imgur.com/O8WNAd7.png)
 
-Третий уровень (Завершение проекта) : 
-![](https://i.imgur.com/GtBVrBX.png)
+Третий уровень (Обсуждение темы) : 
+![](https://i.imgur.com/fnrnFmp.png)
